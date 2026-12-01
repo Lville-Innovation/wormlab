@@ -1,5 +1,9 @@
 # WormLab — a contained sandbox for the AI-worm attack surface
 
+> **New here? Start with [`FOR_STUDENTS.md`](FOR_STUDENTS.md)** — the whole
+> idea in plain English: what an AI worm is, the three weaknesses it feeds
+> on, and how the "glass box" stops it. No background needed.
+
 **What this is.** A small, safe, reproducible lab that recreates the *vulnerabilities*
 an AI agent worm would exploit — inside a sandbox that the agent cannot escape —
 so students can study both the attack surface and the containment at the same time.
